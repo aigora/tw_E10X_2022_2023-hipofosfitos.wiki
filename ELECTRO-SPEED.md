@@ -1,0 +1,35 @@
+**¡Bienvenido a nuestra Wiki!**
+
+**ELECTRO SPEED** es nuestro proyecto más innovador. 
+Esta enfocado a grandes y pequeñas empresas eléctricas españolas.
+
+Con los datos que estas empresas recogen anualmente hemos querido hacer un programa que permita a cualquier trabajador autorizado modificar o simplemente leer los datos recogidos.
+
+Para ello primero hemos creado una función de registro que nos permite saber si el usuario conoce el nombre y la contraseña a introducir o lo que es lo mismo si es un usuario autorizado al programa o no. ¡Dispones de 10 intentos para acceder a dicho programa!
+
+<img width="899" alt="Captura de pantalla 2023-05-28 a las 18 13 02" src="https://github.com/aigora/tw_E10X_2022_2023-hipofosfitos/assets/130755295/249dc815-3f77-4c3f-bbf0-ba639dec8df9">
+
+Después con el fichero de datos proporcionado por la empresa lo leemos, escaneamos e imprimimos. De esta forma el usuario puede ver por pantalla todos los datos iniciales y pensar que quiere hacer con ellos.
+
+Hemos ido leyendo e imprimiendo el fichero por tipos de energía. Como se puede apreciar en este ejemplo de Energía Hidráulica:
+
+<img width="109" alt="Captura de pantalla 2023-05-28 a las 18 20 22" src="https://github.com/aigora/tw_E10X_2022_2023-hipofosfitos/assets/130755295/c8839095-5d1a-4977-b2ac-d4e125f90fe9">
+
+El siguiente paso es que el usuario elija con que datos quiere trabajar. Para esto a parte de darle las opciones en el terminal hemos almacenado la información del fichero en vectores.
+
+<img width="1164" alt="Captura de pantalla 2023-05-28 a las 18 25 22" src="https://github.com/aigora/tw_E10X_2022_2023-hipofosfitos/assets/130755295/e41857a5-ddfd-47dd-962b-cbf5a7f9b8ad">
+
+Una vez que el usuario decide el tipo de energía debe elegir si solo quiere leer o si deseas modificar dichos datos.
+
+Si elige la lectura, se imprimen los datos elegidos y al pulsar la tecla 'w' se limpia la consola y le preguntamos si quiere cerrar el programa o reiniciarlo.
+
+En cambio, si elige modificarlos le ofrecemos el siguiente menú:
+1. Ordenar los datos.
+2. Calcular estadísticas. 
+3. Mezclar los datos.
+
+Para esto hemos utilizado las siguientes funciones.
+
+<img width="170" alt="Captura de pantalla 2023-05-28 a las 18 32 37" src="https://github.com/aigora/tw_E10X_2022_2023-hipofosfitos/assets/130755295/abb4021e-a129-49b6-99e6-45f24b56d252">
+
+Después de realizar lo que el usuario ha pedido, presionando la tecla 'w' se limpia la consola y le preguntamos si quiere cerrar el programa o reiniciarlo.				
