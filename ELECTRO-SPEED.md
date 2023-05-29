@@ -26,13 +26,14 @@ Si elige la lectura, se imprimen los datos elegidos y al pulsar la tecla 'w' se 
 En cambio, si elige modificarlos le ofrecemos el siguiente menú:
 1. Ordenar los datos.
 2. Calcular estadísticas. 
-3. Mezclar los datos.
-
+3. Obtener el valoras alto.
 Para esto hemos utilizado las siguientes funciones.
 
 <img width="170" alt="Captura de pantalla 2023-05-28 a las 18 32 37" src="https://github.com/aigora/tw_E10X_2022_2023-hipofosfitos/assets/130755295/abb4021e-a129-49b6-99e6-45f24b56d252">
 
 <img width="314" alt="Captura de pantalla 2023-05-29 a las 18 52 12" src="https://github.com/aigora/tw_E10X_2022_2023-hipofosfitos/assets/130755295/358b09c7-1e2b-41d3-8eb2-3581f25d6871">
+
+<img width="367" alt="Captura de pantalla 2023-05-29 a las 22 17 57" src="https://github.com/aigora/tw_E10X_2022_2023-hipofosfitos/assets/130755295/0456c7d6-59e6-4836-97bd-81a56bbe9411">
 
 Después de realizar lo que el usuario ha pedido, presionando la tecla 'w' + 'Enter' se limpia la consola y le preguntamos si quiere cerrar el programa o reiniciarlo.	
 
