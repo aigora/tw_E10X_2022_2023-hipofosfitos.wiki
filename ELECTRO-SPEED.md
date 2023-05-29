@@ -40,6 +40,7 @@ Para ello utilizamos esta función y el siguiente bucle.
 
 <img width="439" alt="Captura de pantalla 2023-05-29 a las 19 00 16" src="https://github.com/aigora/tw_E10X_2022_2023-hipofosfitos/assets/130755295/22f91482-33ba-4c5b-8bc9-6af43f781e09">
 
+
 <img width="396" alt="Captura de pantalla 2023-05-29 a las 18 54 21" src="https://github.com/aigora/tw_E10X_2022_2023-hipofosfitos/assets/130755295/df8ca36e-0222-4638-9b7d-464a07659e8d">
 
 **Esperamos que te haya gustado nuestro proyecto y que pronto te unas al equipo ELECTRO SPEED.**
