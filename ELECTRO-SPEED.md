@@ -1,7 +1,7 @@
 **¡Bienvenido a nuestra Wiki!**
 
 **ELECTRO SPEED** es nuestro proyecto más innovador. 
-Esta enfocado a grandes y pequeñas empresas eléctricas españolas.
+Está enfocado a grandes y pequeñas empresas eléctricas españolas.
 
 Con los datos que estas empresas recogen anualmente hemos querido hacer un programa que permita a cualquier trabajador autorizado modificar o simplemente leer los datos recogidos.
 
@@ -30,17 +30,16 @@ En cambio, si elige modificarlos le ofrecemos el siguiente menú:
 
 Para esto hemos utilizado las siguientes funciones.
 
-<img width="314" alt="Captura de pantalla 2023-05-29 a las 18 52 12" src="https://github.com/aigora/tw_E10X_2022_2023-hipofosfitos/assets/130755295/358b09c7-1e2b-41d3-8eb2-3581f25d6871">
-
 <img width="170" alt="Captura de pantalla 2023-05-28 a las 18 32 37" src="https://github.com/aigora/tw_E10X_2022_2023-hipofosfitos/assets/130755295/abb4021e-a129-49b6-99e6-45f24b56d252">
+
+<img width="314" alt="Captura de pantalla 2023-05-29 a las 18 52 12" src="https://github.com/aigora/tw_E10X_2022_2023-hipofosfitos/assets/130755295/358b09c7-1e2b-41d3-8eb2-3581f25d6871">
 
 Después de realizar lo que el usuario ha pedido, presionando la tecla 'w' se limpia la consola y le preguntamos si quiere cerrar el programa o reiniciarlo.	
 
 Para ello utilizamos esta función y el siguiente bucle.
 
-<img width="439" alt="Captura de pantalla 2023-05-29 a las 19 00 16" src="https://github.com/aigora/tw_E10X_2022_2023-hipofosfitos/assets/130755295/22f91482-33ba-4c5b-8bc9-6af43f781e09">
-
-
 <img width="396" alt="Captura de pantalla 2023-05-29 a las 18 54 21" src="https://github.com/aigora/tw_E10X_2022_2023-hipofosfitos/assets/130755295/df8ca36e-0222-4638-9b7d-464a07659e8d">
+
+<img width="439" alt="Captura de pantalla 2023-05-29 a las 19 00 16" src="https://github.com/aigora/tw_E10X_2022_2023-hipofosfitos/assets/130755295/22f91482-33ba-4c5b-8bc9-6af43f781e09">
 
 **Esperamos que te haya gustado nuestro proyecto y que pronto te unas al equipo ELECTRO SPEED.**
