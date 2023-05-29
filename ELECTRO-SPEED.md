@@ -19,7 +19,7 @@ El siguiente paso es que el usuario elija con que datos quiere trabajar. Para es
 
 <img width="1164" alt="Captura de pantalla 2023-05-28 a las 18 25 22" src="https://github.com/aigora/tw_E10X_2022_2023-hipofosfitos/assets/130755295/e41857a5-ddfd-47dd-962b-cbf5a7f9b8ad">
 
-Una vez que el usuario decide el tipo de energía debe elegir si solo quiere leer o si deseas modificar dichos datos.
+Una vez que el usuario decide el tipo de energía debe elegir si solo quiere leer o si desea modificar dichos datos.
 
 Si elige la lectura, se imprimen los datos elegidos y al pulsar la tecla 'w' se limpia la consola y le preguntamos si quiere cerrar el programa o reiniciarlo.
 
@@ -30,6 +30,16 @@ En cambio, si elige modificarlos le ofrecemos el siguiente menú:
 
 Para esto hemos utilizado las siguientes funciones.
 
+<img width="314" alt="Captura de pantalla 2023-05-29 a las 18 52 12" src="https://github.com/aigora/tw_E10X_2022_2023-hipofosfitos/assets/130755295/358b09c7-1e2b-41d3-8eb2-3581f25d6871">
+
 <img width="170" alt="Captura de pantalla 2023-05-28 a las 18 32 37" src="https://github.com/aigora/tw_E10X_2022_2023-hipofosfitos/assets/130755295/abb4021e-a129-49b6-99e6-45f24b56d252">
 
-Después de realizar lo que el usuario ha pedido, presionando la tecla 'w' se limpia la consola y le preguntamos si quiere cerrar el programa o reiniciarlo.				
+Después de realizar lo que el usuario ha pedido, presionando la tecla 'w' se limpia la consola y le preguntamos si quiere cerrar el programa o reiniciarlo.	
+
+Para ello utilizamos esta función y el siguiente bucle.
+
+<img width="625" alt="Captura de pantalla 2023-05-29 a las 18 53 34" src="https://github.com/aigora/tw_E10X_2022_2023-hipofosfitos/assets/130755295/26b764b8-9685-438c-81b1-4aae1ddadd65">
+
+<img width="396" alt="Captura de pantalla 2023-05-29 a las 18 54 21" src="https://github.com/aigora/tw_E10X_2022_2023-hipofosfitos/assets/130755295/df8ca36e-0222-4638-9b7d-464a07659e8d">
+
+Esperamos que te haya gustado nuestro proyecto y que pronto te unas al equipo ELECTRO SPEED.
