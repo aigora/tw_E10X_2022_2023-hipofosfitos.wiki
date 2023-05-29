@@ -34,7 +34,7 @@ Para esto hemos utilizado las siguientes funciones.
 
 <img width="314" alt="Captura de pantalla 2023-05-29 a las 18 52 12" src="https://github.com/aigora/tw_E10X_2022_2023-hipofosfitos/assets/130755295/358b09c7-1e2b-41d3-8eb2-3581f25d6871">
 
-Después de realizar lo que el usuario ha pedido, presionando la tecla 'w' se limpia la consola y le preguntamos si quiere cerrar el programa o reiniciarlo.	
+Después de realizar lo que el usuario ha pedido, presionando la tecla 'w' + 'Enter' se limpia la consola y le preguntamos si quiere cerrar el programa o reiniciarlo.	
 
 Para ello utilizamos esta función y el siguiente bucle.
 
